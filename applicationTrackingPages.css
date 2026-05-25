@@ -1,0 +1,14 @@
+.applivation-tracking-container{
+    height: 70vh;
+    width: 50vw;
+}
+.list-item{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.heading{
+    font-size: 35px;
+    color: brown;
+    font-family: "Roboto";
+}
