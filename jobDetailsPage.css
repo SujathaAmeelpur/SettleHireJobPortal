@@ -1,0 +1,16 @@
+.job_details_page{
+    height: 50vh;display: flex;
+    flex-direction: column;
+    width: 70vw;background-color: rgb(161, 214, 235);
+    text-align: center;
+    border-radius: 25px;
+
+}
+.title{
+    font-size: 20px;
+    color: darkslategrey;
+}
+.text{
+    font-size: 15px;
+    color: lightslategrey;
+}

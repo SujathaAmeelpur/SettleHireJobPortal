@@ -1,0 +1,19 @@
+.heading{
+    font-size: 40px;
+    font-family: "Roboto";
+    color: brown;
+}
+.text{
+    margin: 5px;
+    width: 50%;
+    border-color: none;
+} 
+.profile-container{
+    height: 80vh;
+    width: 80vw;
+    box-shadow: 2px 4px 16px gray;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

@@ -1,0 +1,60 @@
+.bg-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.dashboard{
+    height: 100vh;
+}
+.main-heading{
+    align-self: center;
+    background-color: aliceblue;
+    font-size: 40px;
+}
+input{
+    width: 100%;
+    height: 50px;
+    background-color: transparent;
+    text-align: center;
+    color: white;
+    
+}
+.job-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.container{
+    width: 60vw;
+    height: 40vh;
+    background-color: transparent;
+    align-items: center;
+    margin-top: none;
+    border-radius: 20px;
+    box-shadow: 4px 2px 16px skyblue;
+    text-align: center;
+}
+button{
+    margin-top: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+.job-updates{
+    height: 10vh;
+    width: 100vw;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+.results{
+    font-size: 20px;
+}
+h6{
+    font-size: 30px;
+    font-family: "Roboto";
+    color: brown;
+}
